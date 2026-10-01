@@ -149,12 +149,16 @@ python grasp_push_eval.py
 If you find this work useful in your research, please consider citing our paper:
 
 ```bibtex
-@article{xiao2026gapg,
-  title={GAPG: Geometry Aware Push-Grasping Synergy for Goal-Oriented Manipulation in Clutter},
+@INPROCEEDINGS{11696088,
   author={Xiao, Lijingze and Du, Jinhong and Cong, Yang and Diao, Supeng and Ren, Yu},
-  journal={arXiv preprint arXiv:2603.21195},
-  year={2026}
-}
+  booktitle={2026 IEEE International Conference on Robotics and Automation (ICRA)}, 
+  title={GAPG: Geometry Aware Push-Grasping Synergy for Goal-Oriented Manipulation in Clutter}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={10394-10401},
+  doi={10.1109/ICRA57385.2026.11696088}}
+
 ```
 
 ---
